@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodePulse | Java Code Analyzer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">Code<span>Pulse.</span></div>
+    <div class="nav-label">JAVA CODE QUALITY ANALYZER</div>
+</header>
+
+<main class="container">
+
+    <section class="hero">
+        <p class="eyebrow">SMART STATIC CODE ANALYSIS</p>
+
+        <h1>
+            Write cleaner code.<br>
+            <span>Build with confidence.</span>
+        </h1>
+
+        <p class="subtitle">
+            Upload your Java source file and discover potential
+            code-quality issues with CodePulse.
+        </p>
+    </section>
+
+    <section class="upload-card">
+        <div class="upload-icon">↑</div>
+
+        <h2>Analyze your Java code</h2>
+
+        <p>Select a .java file to begin your analysis.</p>
+
+        <input type="file" id="fileInput" accept=".java">
+
+        <label for="fileInput" class="file-label">
+            Choose Java File
+        </label>
+
+        <p id="fileName">No file selected</p>
+
+        <button id="analyzeBtn">Analyze Code</button>
+
+        <p id="status" role="status"></p>
+    </section>
+
+    <section id="results" class="results" hidden>
+
+        <h2>Analysis Report</h2>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <span>Quality Score</span>
+                <strong id="score">--</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Lines of Code</span>
+                <strong id="lines">--</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Classes</span>
+                <strong id="classes">--</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Methods</span>
+                <strong id="methods">--</strong>
+            </div>
+
+            <div class="stat-card">
+                <span>Issues Found</span>
+                <strong id="issues">--</strong>
+            </div>
+
+        </div>
+
+        <h3>Detected Issues</h3>
+
+        <div id="issueList"></div>
+
+        <p id="reportNote" class="note"></p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>CodePulse | Built with Java & Spring Boot</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>

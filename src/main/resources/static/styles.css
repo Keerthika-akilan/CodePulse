@@ -1,0 +1,176 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #172033;
+}
+
+.navbar {
+    background: #111827;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+.nav-label {
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 55px auto;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.eyebrow {
+    color: #0284c7;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #0284c7;
+}
+
+.subtitle {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.upload-card {
+    background: white;
+    padding: 35px;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.upload-icon {
+    font-size: 35px;
+    color: #0284c7;
+}
+
+#fileInput {
+    display: none;
+}
+
+.file-label,
+button {
+    display: inline-block;
+    padding: 12px 22px;
+    margin: 12px 5px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.file-label {
+    border: 1px solid #0284c7;
+    color: #0284c7;
+}
+
+button {
+    border: none;
+    background: #0284c7;
+    color: white;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+#status {
+    color: #0284c7;
+}
+
+.results {
+    margin-top: 35px;
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+}
+
+.stat-card {
+    padding: 18px;
+    background: #eff6ff;
+    border-radius: 9px;
+    text-align: center;
+}
+
+.stat-card span {
+    display: block;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 25px;
+    margin-top: 8px;
+    color: #0369a1;
+}
+
+#issueList > div {
+    padding: 12px;
+    margin: 10px 0;
+    background: #f8fafc;
+    border-left: 4px solid #0284c7;
+    border-radius: 5px;
+    line-height: 1.5;
+}
+
+.note {
+    color: #64748b;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+@media (max-width: 600px) {
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

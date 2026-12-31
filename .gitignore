@@ -1,0 +1,11 @@
+target/
+backup/
+src_backup/
+*.class
+*.log
+error-log.txt
+java-files.txt
+.idea/
+.vscode/
+*.iml
+*.zip
